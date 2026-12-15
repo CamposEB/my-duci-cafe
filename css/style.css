@@ -247,3 +247,36 @@ footer .credito{color:#f7efe3}
 .video-play{position:absolute;inset:0;display:grid;place-items:center;font-size:3rem;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.55)}
 .video-legenda{position:absolute;left:0;right:0;bottom:0;padding:.9rem;text-align:center;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(40,28,18,.78))}
 footer .redes a{color:#f2d8ae}
+
+/* v7: mobile — header compacto, hero em faixa de foto + painel de texto (sem ampliar/cortar pratos) */
+.zap-curto{display:none}
+@media(max-width:640px){
+ .topo{gap:.6rem;padding:.55rem .8rem}
+ .topo.rolou{padding:.45rem .8rem}
+ .marca{gap:.5rem;min-width:0}
+ .marca img{width:42px;height:42px;flex:0 0 auto}
+ .marca strong{font-size:1.08rem;white-space:nowrap}
+ .marca small{font-size:.54rem;letter-spacing:.1em;white-space:nowrap}
+ .topo .btn-zap{margin-left:auto;padding:.52rem .9rem;font-size:.92rem;white-space:nowrap;flex:0 0 auto}
+ .zap-longo{display:none}.zap-curto{display:inline}
+ .hero{display:block;min-height:0;background:#22301d}
+ .hero-foto{position:relative;display:block;height:36svh;min-height:248px;max-height:340px;object-position:center 46%}
+ .hero-veu{inset:0 0 auto;height:36svh;min-height:248px;max-height:340px;
+  background:linear-gradient(180deg,rgba(24,16,9,.55),rgba(24,16,9,0) 42%,rgba(34,48,29,0) 72%,#22301d 100%)}
+ .hero-texto{padding:1.15rem 1.15rem 2.1rem;text-shadow:none}
+ .hero .olho{font-size:.66rem;letter-spacing:.2em}
+ .hero h1{font-size:2.35rem;margin:.25rem 0 .55rem}
+ .hero-sub{font-size:1.02rem}
+ .hero-acoes{gap:.55rem;margin:1rem 0 .9rem;flex-wrap:nowrap}
+ .hero-acoes .btn{flex:1;text-align:center;padding:.78rem .4rem;font-size:.94rem;white-space:nowrap}
+ .hero-horario{font-size:.98rem;margin:.2rem 0}
+ .hero-social{font-size:.92rem;margin:.35rem 0 0}
+ .secao{padding:3rem 1.05rem}
+ .galeria{grid-template-columns:1fr 1fr;gap:.55rem}
+ .galeria img{height:148px}
+ .visitar .hero-acoes{flex-wrap:wrap}
+ .visitar .hero-acoes .btn{flex:1 1 42%}
+ .horarios li{font-size:.95rem}
+ .eventos-cartao .btn{white-space:normal;text-align:center}
+ footer{padding:2.6rem 1rem 6rem}
+}
