@@ -17,7 +17,7 @@ window.CARDAPIO=[
 ['Cappuccino de pistache 180 ml',20,'Cappuccino, leite cremoso e brigadeiro de pistache, com borda'],
 ['Matcha Latte 180 ml',20,'Matcha e leite cremoso'],['Chocolate quente belga',20,'','chocolate-quente'],
 ['Adicional de chantilly',4,''],['Adicional de Nutella',4,''],['Adicional de leite vegetal',4,'']]},
-{id:'salgados',nome:'Salgados & Lanches',foto:'cappuccino',itens:[
+{id:'salgados',nome:'Salgados & Lanches',foto:'salgados',itens:[
 ['Coxinha de frango cremoso',16,'Massa de batata recheada de frango com catupiry, empanada na farinha panko'],
 ['Coxinha de costela com catupiry',18,''],['Coxinha de carne seca com cream cheese',18,''],
 ['Empadão de frango com catupiry',21,''],['Empadão de palmito com alho-poró',21,''],

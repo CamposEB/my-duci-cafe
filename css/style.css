@@ -178,3 +178,47 @@ p{color:#5d4c3a}
 .pedir:hover{background:var(--verde-escuro);color:var(--creme)}
 @media(max-width:820px){.grade{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.topo{transition:none}.abas{scroll-behavior:auto}}
+
+/* — v4 (15/12): contraste AA, WhatsApp harmonizado, vitrine do cardápio — */
+:root{--dourado-texto:#7d5527;--zap:#0e7a3d;--zap-escuro:#0a5c2e}
+.hero-veu{background:linear-gradient(180deg,rgba(24,16,9,.62),rgba(24,16,9,.38) 34%,rgba(24,16,9,.78) 68%,rgba(24,16,9,.92) 100%)}
+.hero-texto{text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.hero .olho{color:#ffd9a0}
+.hero h1{color:#fff}.hero h1 em{color:#ffd9a0}
+.hero-sub{color:#fff;font-weight:500;font-size:1.16rem}
+.hero-horario{color:#fff;opacity:1;font-weight:600}
+.hero-social{color:#fff;opacity:1;font-weight:500}
+.hero-social strong{color:#ffd9a0}
+.btn-linha{background:rgba(24,16,9,.45);border-color:#fff;color:#fff}
+.btn-linha:hover{background:rgba(24,16,9,.7)}
+.btn-claro{color:#43301f}
+.btn-zap{background:var(--zap);color:#fff;display:inline-flex;align-items:center;gap:.5rem}
+.btn-zap:hover{background:var(--zap-escuro);color:#fff}
+.btn-zap svg{flex:0 0 auto}
+.topo .btn-zap{background:var(--zap);color:#fff;border:1px solid rgba(255,255,255,.65);box-shadow:0 6px 18px rgba(10,92,46,.35)}
+.topo .btn-zap:hover{background:var(--zap-escuro);color:#fff}
+.zap-flutuante{background:var(--zap);color:#fff}
+.zap-flutuante:hover{background:var(--zap-escuro)}
+.olho.escuro{color:var(--dourado-texto)}
+.sub{color:#5d4c3a}
+.nota-cardapio{color:#5d4c3a}
+.cat-cab span{color:var(--dourado-texto)}
+.item .preco{color:var(--dourado-texto);font-weight:700}
+.item p{color:#5d4c3a}
+.ritual-card p,.fav p{color:#5d4c3a}
+.marca small{color:#ffd9a0}
+.topo.rolou .marca small{color:var(--dourado-texto)}
+footer{background:#22301d;color:#f7efe3}
+footer p{color:#f7efe3}
+footer .credito{color:#f7efe3}
+.credito a{color:#ffd9a0;text-decoration:underline;text-underline-offset:3px}
+.eventos-cartao p{color:#fff}
+.eventos-cartao .olho{color:#ffd9a0}
+.faixa{color:#fff}
+/* vitrine: foto nos itens que têm foto real, alvo de toque >=44px, preço forte */
+.item.com-foto{display:grid;grid-template-columns:92px 1fr;gap:1rem;align-items:start}
+.item-thumb{width:92px;height:92px;object-fit:cover;border-radius:14px;box-shadow:0 6px 16px rgba(67,48,31,.18)}
+.pedir{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.55rem 1.05rem;border:1.5px solid var(--zap);color:var(--zap-escuro);font-weight:600}
+.pedir:hover{background:var(--zap);color:#fff}
+.pedir svg{flex:0 0 auto}
+@media(max-width:560px){.item.com-foto{grid-template-columns:76px 1fr;gap:.8rem}.item-thumb{width:76px;height:76px}}
