@@ -28,3 +28,6 @@ cardápio transcrito da foto real enviada pela casa. Sem site próprio (só Link
 
 ## Elevação (15/12/2026)
 Referências: bakery/café premiados (Awwwards), Milk Bar/GAIL's/Tatte (foto real no hero, cardápio fotografado, pedir ao alcance do polegar) e padrão dos sítios do Campos. Adicionados: hero com prova social do Instagram (+16 mil), "O dia na My Duci" (ritual por horário com atalho para a categoria), "Favoritos da casa", barra de busca/categorias fixa (sticky), reveal leve com IntersectionObserver, hover/zoom nos cards, seção Encomendas & Eventos, header com sombra ao rolar. `og:url`/`og:image` absolutos para https://camposeb.github.io/my-duci-cafe/ (capa 1200×630, 76 KB). Cache-busting `?v=20261215-2`.
+
+## Capa do link (15/12/2026, refeita)
+No padrão Solar Vivi Viva / Recanto das Garças: foto real dominante em tela cheia, nome grande em serifada, chamada espaçada ("Sabores autorais · Londrina"), sem painel/colagem/selo. `og:image`/`twitter:image` apontam para a capa hospedada temporariamente (expira 17/12/2026); migração permanente: salvar `og-capa.jpg` (1200×630, ~94 KB) na raiz/`assets/images/` do repo pelo PC e trocar as URLs para `https://camposeb.github.io/my-duci-cafe/og-capa.jpg`, depois rodar o Facebook Debugger.
