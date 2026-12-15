@@ -237,3 +237,13 @@ footer .credito{color:#f7efe3}
  .sobre-fotos .sobre-foto-detalhe{width:52%;border-width:5px;border-radius:16px}
  .sobre-fotos .sobre-selo{width:68px;height:68px;top:-14px;left:-8px;border-width:3px}
 }
+
+/* v6: hero menos ampliado + vídeo leve (poster, clique abre o reels) + redes */
+.hero{min-height:80svh}
+.hero-foto{animation:none;transform:none;object-position:center 38%}
+@media(max-width:760px){.hero{min-height:76svh}}
+.video-cartao{position:relative;display:block;max-width:760px;margin:1.6rem auto 0;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(67,48,31,.22)}
+.video-cartao img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.video-play{position:absolute;inset:0;display:grid;place-items:center;font-size:3rem;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.55)}
+.video-legenda{position:absolute;left:0;right:0;bottom:0;padding:.9rem;text-align:center;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(40,28,18,.78))}
+footer .redes a{color:#f2d8ae}

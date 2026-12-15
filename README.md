@@ -34,3 +34,7 @@ No padrão Solar Vivi Viva / Recanto das Garças: foto real dominante em tela ch
 
 ## Correções v3 (15/12/2026, feedback do Campos)
 Header redesenhado (transparente sobre o hero, sólido ao rolar, some descendo e volta subindo), favicon da logo real embutido em data URI no `index.html` (migração: salvar `assets/images/favicon.png` e trocar o `href`), cardápio em lista editorial (categoria com foto circular, nome + pontilhado + preço, sem foto repetida por item), categorias com setas ‹ › no desktop e swipe no mobile (todas as 8 alcançáveis), tipografia Fraunces + Jost e paleta refinada. Cache-busting `?v=20261215-3`. Capa do link (og:image) inalterada.
+
+## Vídeo (v6)
+Seção de vídeo leve: poster real + clique abre o reels oficial no Instagram (sem pesar a abertura). Para embutir o arquivo depois pelo PC: baixar/exportar o reels, comprimir para WebM/MP4 curto (muted, loop, preload="none", poster) em `assets/video/myduci.mp4` e trocar o link `.video-cartao` por `<video>` — o conector GitHub só sobe texto, por isso o binário não entrou por aqui.
+Redes confirmadas: Instagram @myducicafe, Instagram de eventos @cintiapradogastronomia, Facebook facebook.com/Cintiaaprado. TikTok/YouTube oficiais não foram encontrados/verificados.
