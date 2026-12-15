@@ -280,3 +280,24 @@ footer .redes a{color:#f2d8ae}
  .eventos-cartao .btn{white-space:normal;text-align:center}
  footer{padding:2.6rem 1rem 6rem}
 }
+
+/* v8: somente botão "Pedir no WhatsApp" do topo — texto completo em uma linha */
+.topo .btn-zap{white-space:nowrap;flex:0 0 auto}
+.topo .btn-zap .zap-longo{display:inline}
+.topo .btn-zap .zap-curto{display:none}
+@media(max-width:640px){
+ .topo{gap:.5rem;padding:.55rem .65rem}
+ .topo.rolou{padding:.45rem .65rem}
+ .marca{gap:.45rem}
+ .marca img{width:38px;height:38px}
+ .marca strong{font-size:.98rem}
+ .marca small{font-size:.48rem;letter-spacing:.06em}
+ .topo .btn-zap{margin-left:auto;gap:.35rem;padding:.52rem .72rem;font-size:.82rem;letter-spacing:.01em;line-height:1}
+ .topo .btn-zap svg{width:16px;height:16px}
+}
+@media(max-width:380px){
+ .marca small{display:none}
+ .marca strong{font-size:.95rem}
+ .topo .btn-zap{padding:.5rem .62rem;font-size:.78rem}
+ .topo .btn-zap svg{width:15px;height:15px}
+}
