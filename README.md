@@ -31,3 +31,6 @@ Referências: bakery/café premiados (Awwwards), Milk Bar/GAIL's/Tatte (foto rea
 
 ## Capa do link (15/12/2026, refeita)
 No padrão Solar Vivi Viva / Recanto das Garças: foto real dominante em tela cheia, nome grande em serifada, chamada espaçada ("Sabores autorais · Londrina"), sem painel/colagem/selo. `og:image`/`twitter:image` apontam para a capa hospedada temporariamente (expira 17/12/2026); migração permanente: salvar `og-capa.jpg` (1200×630, ~94 KB) na raiz/`assets/images/` do repo pelo PC e trocar as URLs para `https://camposeb.github.io/my-duci-cafe/og-capa.jpg`, depois rodar o Facebook Debugger.
+
+## Correções v3 (15/12/2026, feedback do Campos)
+Header redesenhado (transparente sobre o hero, sólido ao rolar, some descendo e volta subindo), favicon da logo real embutido em data URI no `index.html` (migração: salvar `assets/images/favicon.png` e trocar o `href`), cardápio em lista editorial (categoria com foto circular, nome + pontilhado + preço, sem foto repetida por item), categorias com setas ‹ › no desktop e swipe no mobile (todas as 8 alcançáveis), tipografia Fraunces + Jost e paleta refinada. Cache-busting `?v=20261215-3`. Capa do link (og:image) inalterada.
