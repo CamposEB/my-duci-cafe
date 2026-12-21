@@ -301,3 +301,12 @@ footer .redes a{color:#f2d8ae}
  .topo .btn-zap{padding:.5rem .62rem;font-size:.78rem}
  .topo .btn-zap svg{width:15px;height:15px}
 }
+
+/* v9 primeira visita */
+.primeira{background:linear-gradient(180deg,#fff8ec,#f7ead2)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:1120px;margin:2rem auto}
+.passo,.primeira-card{background:#fffdf7;border:1px solid #e4d2ae;border-radius:24px;padding:1.4rem;box-shadow:0 14px 34px rgba(74,52,25,.10)}
+.passo span{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#33402c;color:#fff;font-weight:700;font-size:1.2rem}
+.passo a,.primeira-card a{font-weight:700;color:#5c6b52}
+.primeira-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:1120px;margin:0 auto}
+@media(max-width:820px){.passos,.primeira-grade{grid-template-columns:1fr}.passo,.primeira-card{padding:1.15rem}}
