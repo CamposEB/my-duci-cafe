@@ -1,5 +1,5 @@
 (function(){
-const A=window.ASSETS||{}, WA='https://wa.me/message/HBNR54KEVE64F1';
+const A=window.ASSETS||{}, WA='https://wa.me/554333251155';
 document.querySelectorAll('img[data-img]').forEach(i=>{const s=A[i.dataset.img];if(s)i.src=s;});
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const catalogo=document.getElementById('catalogo'),abas=document.getElementById('abas'),busca=document.getElementById('busca');
