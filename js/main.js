@@ -11,7 +11,7 @@ function itemHTML(cat,it){
  return `<article class="item${thumb?' com-foto':''}">${thumb}<div class="item-corpo">
  <div class="item-linha"><h4>${nome}</h4><span class="pontos" aria-hidden="true"></span><span class="preco">R$ ${preco}</span></div>
  ${desc?`<p>${desc}</p>`:''}
- <div class="item-rodape"><a class="pedir" href="${WA}" target="_blank" rel="noopener" aria-label="Pedir ${nome} no WhatsApp">${WA_ICO}Pedir no WhatsApp</a></div>
+ <div class="item-rodape"><a class="pedir" href="${WA}?text=${encodeURIComponent('Olá! Quero pedir: '+nome+' (R$ '+preco+')')}" target="_blank" rel="noopener" aria-label="Pedir ${nome} no WhatsApp">${WA_ICO}Pedir no WhatsApp</a></div>
  </div></article>`;
 }
 function render(){
