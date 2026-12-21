@@ -319,3 +319,5 @@ footer .redes a{color:#f2d8ae}
 .cardapio-expandir{text-align:center;margin:1.6rem auto .4rem}
 .cardapio-expandir p{color:#6d5a4a;font-size:.92rem}
 @media(max-width:640px){.hero-foto,.hero-veu{height:46svh}.hero-texto{margin-top:-2.4rem;padding-top:1.6rem}}
+
+.hero-nota{margin-top:.55rem;font-size:.82rem;color:rgba(255,250,238,.78)}
